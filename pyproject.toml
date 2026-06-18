@@ -1,0 +1,15 @@
+[tool.poetry]
+name = "micro-autograd"
+version = "0.1.0"
+description = ""
+authors = ["Saroj Shrestha <saroj@managevehicle.com>"]
+readme = "README.md"
+packages = [{include = "micro_autograd"}]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
